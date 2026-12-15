@@ -1,0 +1,6 @@
+experiment,events,allowed,rate_limited,blocked,alerted_sources,detection_time_s,legit_success_rate,attack_mitigation_rate,false_positives,false_positive_rate,false_negatives,false_negative_rate
+A: Normal,210,210,0,0,0,N/A,1.0,N/A,0,0.0,N/A,N/A
+B: Flash crowd,312,286,26,0,3,N/A,0.9167,N/A,26,0.0833,N/A,N/A
+C: Mixed attack,1650,345,211,1094,2,2.0,1.0,0.9158,0,0.0,120,0.0842
+D1: Strict,1650,105,0,1545,4,0.666,0.3778,0.986,140,0.6222,20,0.014
+D2: Lenient,1650,645,511,494,2,4.0,1.0,0.7053,0,0.0,420,0.2947
