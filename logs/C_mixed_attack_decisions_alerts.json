@@ -1,0 +1,64 @@
+[
+ {
+  "timestamp": 22.065,
+  "rule": "A",
+  "event": "new_episode",
+  "client_id": "node-17",
+  "measurement": 31,
+  "threshold": 30
+ },
+ {
+  "timestamp": 23.731,
+  "rule": "B",
+  "event": "raised",
+  "measurement": 81,
+  "threshold": 80
+ },
+ {
+  "timestamp": 27.537,
+  "rule": "A",
+  "event": "new_episode",
+  "client_id": "node-42",
+  "measurement": 31,
+  "threshold": 30
+ },
+ {
+  "timestamp": 32.131,
+  "rule": "A",
+  "event": "repeat_offense",
+  "client_id": "node-17",
+  "measurement": 150,
+  "threshold": 30
+ },
+ {
+  "timestamp": 37.537,
+  "rule": "A",
+  "event": "repeat_offense",
+  "client_id": "node-42",
+  "measurement": 120,
+  "threshold": 30
+ },
+ {
+  "timestamp": 62.131,
+  "rule": "A",
+  "event": "repeat_offense",
+  "client_id": "node-17",
+  "measurement": 150,
+  "threshold": 30
+ },
+ {
+  "timestamp": 67.537,
+  "rule": "A",
+  "event": "repeat_offense",
+  "client_id": "node-42",
+  "measurement": 120,
+  "threshold": 30
+ },
+ {
+  "timestamp": 83.324,
+  "rule": "B",
+  "event": "cleared",
+  "measurement": 71,
+  "threshold": 80
+ }
+]

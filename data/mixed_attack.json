@@ -1,0 +1,11552 @@
+[
+ {
+  "timestamp": 0.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 0.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 0.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 1.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 1.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 2.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 2.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 2.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 3.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 3.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 4.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 4.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 4.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 5.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 5.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 6.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 6.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 6.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 7.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 7.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 8.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 8.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 8.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 9.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 9.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 10.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 10.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 10.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 11.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 11.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 12.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 12.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 12.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 13.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 13.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 14.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 14.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 14.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 15.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 15.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 16.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 16.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 16.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 17.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 17.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 18.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 18.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 18.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 19.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 19.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 20.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 21.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 21.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 21.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 22.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 22.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 22.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 22.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 23.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 23.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 23.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 24.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 24.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 24.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 24.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 25.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 25.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 25.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 26.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 26.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 26.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 26.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 27.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 27.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 27.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 28.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 28.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 28.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 28.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 29.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 29.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 29.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 30.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 30.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 30.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 30.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 31.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 31.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 31.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 32.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 32.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 32.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 32.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 33.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 33.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 33.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 34.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 34.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 34.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 34.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 35.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 35.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 35.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 36.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 36.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 36.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 36.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 37.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 37.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 37.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 38.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 38.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 38.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 38.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 39.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 39.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 39.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 40.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 40.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 40.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 40.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 41.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 41.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 41.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 42.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 42.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 42.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 42.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 43.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 43.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 43.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 44.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 44.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 44.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 44.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 45.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 45.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 45.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 46.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 46.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 46.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 46.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 47.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 47.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 47.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 48.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 48.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 48.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 48.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 49.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 49.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 49.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 50.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 50.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 50.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 50.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 51.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 51.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 51.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 52.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 52.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 52.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 52.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 53.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 53.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 53.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 54.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 54.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 54.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 54.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 55.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 55.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 55.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 56.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 56.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 56.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 56.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 57.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 57.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 57.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 58.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 58.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 58.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 58.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 59.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 59.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 59.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 60.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 60.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 60.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 60.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 61.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 61.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 61.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 62.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 62.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 62.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 62.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 63.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 63.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 63.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 64.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 64.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 64.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 64.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 65.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 65.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 65.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 66.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 66.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 66.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 66.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 67.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 67.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 67.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 68.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 68.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 68.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 68.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 69.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 69.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 69.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 70.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 70.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 70.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 70.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 71.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 71.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 71.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 72.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 72.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 72.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 72.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 73.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/missing",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 73.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 73.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.037,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.065,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.12,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.131,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.198,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.204,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.265,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.287,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 74.331,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.37,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.398,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.454,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.465,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 74.531,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.537,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.598,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.62,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.665,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.704,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.731,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.787,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.798,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.865,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.87,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 74.931,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.954,
+  "client_id": "node-42",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 74.998,
+  "client_id": "node-17",
+  "method": "GET",
+  "path": "/",
+  "label": "attack"
+ },
+ {
+  "timestamp": 75.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 75.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 76.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 76.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 76.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 77.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 77.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 78.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 78.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 78.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 79.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 79.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 80.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 80.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 80.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 81.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 81.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 82.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 82.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 82.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 83.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 83.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 84.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 84.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 84.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 85.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 85.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 86.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 86.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 86.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 87.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 87.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 88.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 88.518,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 88.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 89.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 89.883,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ }
+]

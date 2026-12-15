@@ -1,0 +1,1472 @@
+[
+ {
+  "timestamp": 0.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 0.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 0.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 1.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 1.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 1.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 1.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 2.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 2.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 2.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 3.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 3.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 3.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 3.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 4.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 4.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 4.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 5.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 5.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 5.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 5.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 6.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 6.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 6.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 7.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 7.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 7.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 7.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 8.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 8.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 8.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 9.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 9.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 9.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 9.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 10.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 10.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 10.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 11.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 11.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 11.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 11.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 12.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 12.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 12.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 13.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 13.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 13.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 13.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 14.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 14.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 14.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 15.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 15.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 15.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 15.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 16.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 16.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 16.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 17.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 17.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 17.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 17.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 18.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 18.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 18.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 19.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 19.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 19.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 19.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 20.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 21.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 21.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 21.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 21.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 22.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 22.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 22.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 23.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 23.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 23.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 23.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 24.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 24.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 24.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 25.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 25.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 25.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 25.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 26.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 26.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 26.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 27.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 27.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 27.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 27.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 28.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 28.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 28.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 29.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 29.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 29.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 29.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 30.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 30.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 30.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 31.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 31.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 31.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 31.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 32.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 32.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 32.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 33.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 33.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 33.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 33.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 34.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 34.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 34.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 35.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 35.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 35.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 35.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 36.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 36.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 36.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 37.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 37.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 37.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 37.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 38.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 38.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 38.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 39.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 39.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 39.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 39.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 40.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 40.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 40.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 41.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 41.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 41.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 41.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 42.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 42.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 42.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 43.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 43.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 43.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 43.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 44.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 44.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 44.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 45.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 45.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 45.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 45.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 46.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 46.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 46.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 47.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 47.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 47.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 47.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 48.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 48.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 48.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 49.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 49.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 49.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 49.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 50.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 50.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 50.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 51.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 51.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 51.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 51.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 52.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 52.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 52.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 53.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 53.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 53.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 53.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 54.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 54.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 54.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 55.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 55.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 55.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 55.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 56.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 56.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 56.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 57.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/missing",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 57.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 57.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 57.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 58.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 58.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 58.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 59.104,
+  "client_id": "client-c",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 59.314,
+  "client_id": "client-b",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 59.324,
+  "client_id": "client-a",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ },
+ {
+  "timestamp": 59.385,
+  "client_id": "trusted-client",
+  "method": "GET",
+  "path": "/",
+  "label": "legitimate"
+ }
+]

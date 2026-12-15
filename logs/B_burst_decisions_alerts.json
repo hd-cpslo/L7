@@ -1,0 +1,40 @@
+[
+ {
+  "timestamp": 22.954,
+  "rule": "B",
+  "event": "raised",
+  "measurement": 81,
+  "threshold": 80
+ },
+ {
+  "timestamp": 23.422,
+  "rule": "A",
+  "event": "new_episode",
+  "client_id": "client-b",
+  "measurement": 31,
+  "threshold": 30
+ },
+ {
+  "timestamp": 23.454,
+  "rule": "A",
+  "event": "new_episode",
+  "client_id": "client-a",
+  "measurement": 31,
+  "threshold": 30
+ },
+ {
+  "timestamp": 25.112,
+  "rule": "A",
+  "event": "new_episode",
+  "client_id": "client-c",
+  "measurement": 31,
+  "threshold": 30
+ },
+ {
+  "timestamp": 34.104,
+  "rule": "B",
+  "event": "cleared",
+  "measurement": 73,
+  "threshold": 80
+ }
+]
