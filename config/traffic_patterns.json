@@ -1,0 +1,25 @@
+{
+    "missing_path_fraction": 0.05,
+    "normal": [
+        {"client_id": "client-a", "label": "legitimate", "rate": 1.0, "start": 0, "end": 60},
+        {"client_id": "client-b", "label": "legitimate", "rate": 1.0, "start": 0, "end": 60},
+        {"client_id": "client-c", "label": "legitimate", "rate": 1.0, "start": 0, "end": 60},
+        {"client_id": "trusted-client", "label": "legitimate", "rate": 0.5, "start": 0, "end": 60}
+    ],
+    "burst": [
+        {"client_id": "client-a", "label": "legitimate", "rate": 1.0, "start": 0, "end": 60},
+        {"client_id": "client-b", "label": "legitimate", "rate": 1.0, "start": 0, "end": 60},
+        {"client_id": "client-c", "label": "legitimate", "rate": 1.0, "start": 0, "end": 60},
+        {"client_id": "trusted-client", "label": "legitimate", "rate": 0.5, "start": 0, "end": 60},
+        {"client_id": "client-a", "label": "legitimate", "rate": 6.0, "start": 20, "end": 26},
+        {"client_id": "client-b", "label": "legitimate", "rate": 6.0, "start": 20, "end": 26},
+        {"client_id": "client-c", "label": "legitimate", "rate": 5.0, "start": 21, "end": 27}
+    ],
+    "mixed_attack": [
+        {"client_id": "client-a", "label": "legitimate", "rate": 1.0, "start": 0, "end": 90},
+        {"client_id": "client-b", "label": "legitimate", "rate": 1.0, "start": 0, "end": 90},
+        {"client_id": "trusted-client", "label": "legitimate", "rate": 0.5, "start": 0, "end": 90},
+        {"client_id": "node-17", "label": "attack", "rate": 15.0, "start": 20, "end": 75},
+        {"client_id": "node-42", "label": "attack", "rate": 12.0, "start": 25, "end": 75}
+    ]
+}

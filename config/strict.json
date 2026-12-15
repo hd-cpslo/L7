@@ -1,0 +1,11 @@
+{
+    "window_seconds": 10,
+    "per_source_threshold": 10,
+    "global_threshold": 50,
+    "rate_limit_per_second": 2,
+    "block_cooldown_seconds": 60,
+    "violations_before_block": 1,
+    "repeat_offense_interval_seconds": 5,
+    "recovery_seconds": 30,
+    "allowlist": ["trusted-client"]
+}
